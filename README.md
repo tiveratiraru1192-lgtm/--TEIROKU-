@@ -11,7 +11,6 @@
 | Windows x64 | 軽量版 | [ZIP](Teiroku-1.0.1.1-win-x64-lite.zip) | .NET 9 Runtime (x64) |
 | Linux x64 | 軽量版 | [tar.gz](Teiroku-1.0.1.1-linux-x64-lite.tar.gz) | .NET 9 Runtimeとデスクトップ環境 |
 
-配布ファイルのSHA-256は [`1.0.0/SHA256SUMS.txt`](1.0.0/SHA256SUMS.txt) で確認できます。
 
 ## 主な機能
 
